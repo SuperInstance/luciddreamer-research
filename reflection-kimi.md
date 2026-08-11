@@ -1,0 +1,1 @@
+unknown command 'Read /home/eileen/projects/luciddreamer-research/the-shipwrights-notebook.md. Write a 2000 word spatial reflection on LucidDreamer.AI to stdout. What is the SHAPE? What structural connections exist? What does the harbor look like from above?'. See 'kimi --help'.
